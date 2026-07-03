@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Gerador de Senhas</title>
+
+    <!-- Ícones -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+    <!-- Fonte -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="background"></div>
+
+    <main class="container">
+
+        <section class="card">
+
+            <div class="titulo">
+
+                <div class="icone">
+                    <i class="fa-solid fa-lock"></i>
+                </div>
+
+                <h1>Gerador de Senhas</h1>
+
+                <p>
+                    Gere instantaneamente uma senha forte, segura e elegante.
+                </p>
+
+            </div>
+
+            <!-- Campo da senha -->
+
+            <div class="senha-box">
+
+                <label>Senha Gerada</label>
+
+                <div class="campo">
+
+                    <input
+                        type="text"
+                        id="campoSenha"
+                        readonly>
+
+                    <button
+                        id="copiar"
+                        title="Copiar senha">
+
+                        <i class="fa-regular fa-copy"></i>
+
+                    </button>
+
+                </div>
+
+            </div>
+
+            <!-- Personalização -->
+
+            <div class="config">
+
+                <h2>Personalize sua senha</h2>
+
+                <div class="grid">
+
+                    <!-- Quantidade -->
+
+                    <div class="item">
+
+                        <h3>Número de caracteres</h3>
+
+                        <div class="contador">
+
+                            <button id="menos">
+                                <i class="fa-solid fa-minus"></i>
+                            </button>
+
+                            <span id="valor">12</span>
+
+                            <button id="mais">
+                                <i class="fa-solid fa-plus"></i>
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                    <!-- Opções -->
+
+                    <div class="item">
+
+                        <h3>Características</h3>
+
+                        <div class="opcoes">
+
+                            <label>
+
+                                <input
+                                    type="checkbox"
+                                    id="maiusculas"
+                                    checked>
+
+                                Letras maiúsculas
+
+                            </label>
+
+                            <label>
+
+                                <input
+                                    type="checkbox"
+                                    id="minusculas"
+                                    checked>
+
+                                Letras minúsculas
+
+                            </label>
+
+                            <label>
+
+                                <input
+                                    type="checkbox"
+                                    id="numeros"
+                                    checked>
+
+                                Números
+
+                            </label>
+
+                            <label>
+
+                                <input
+                                    type="checkbox"
+                                    id="simbolos">
+
+                                Símbolos
+
+                            </label>
+
+                        </div>
+
+                    </div>
+
+                    <!-- Força -->
+
+                    <div class="item">
+
+                        <h3>Força da senha</h3>
+
+                        <div class="barra">
+
+                            <div
+                                class="progresso"
+                                id="barraForca">
+
+                            </div>
+
+                        </div>
+
+                        <p id="textoForca">
+                            Média
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Botões -->
+
+            <div class="botoes">
+
+                <button
+                    id="gerar"
+                    class="btn-gerar">
+
+                    <i class="fa-solid fa-wand-magic-sparkles"></i>
+
+                    Gerar Nova Senha
+
+                </button>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="mains.js"></script>
+
+</body>
+
+</html>
